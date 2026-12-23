@@ -16,7 +16,7 @@
       msg.querySelector('h2').style.opacity = 1;
       msg.removeAttribute('aria-hidden');
       gift.style.display = 'none';
-      document.getElementById('again').onclick = function () { location.reload(); };
+      msg.querySelector('.more').style.display = 'none';
       var p = document.getElementById('song').play();
       if (p && p['catch']) p['catch'](function () {});
     };

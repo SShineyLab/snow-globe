@@ -21,36 +21,35 @@
 <link rel="preload" href="text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="globe.bin" as="fetch" crossorigin>
 <link rel="preload" href="interior_night.webp" as="image" crossorigin>
-<link rel="stylesheet" href="style.css?v=ab27624187">
+<link rel="stylesheet" href="style.css?v=6566168e3b">
 <script src="safety.js"></script>
-<script type="module" src="app.js?v=9012e2a102"></script>
+<script type="module" src="app.js?v=73e5f49426"></script>
 </head>
 <body>
-<canvas id="globe" role="button" tabindex="-1" aria-label="Snow globe with a snowman inside. Press Space to shake it." data-plaque="Merry Christmas"></canvas>
+<canvas id="globe" role="button" tabindex="-1" aria-label="Snow globe with a snowman inside. Press Space to shake it." data-plaque="Merry Christmas" data-tag=""></canvas>
 
 <main id="card" inert>
   <div id="intro">
-    <h1>Give it a shake</h1>
+    <h1>Shake the globe</h1>
     <p id="hint"></p>
+    <div id="progress" aria-hidden="true"><i id="bar"></i></div>
   </div>
   <div id="msg" class="off" aria-hidden="true">
     <h2>Merry Christmas</h2>
     <p>Have a lovely Christmas and a happy New Year.</p>
-    <button id="again" type="button">Shake it again</button>
+    <p class="more">Shake it whenever you like</p>
   </div>
 </main>
+<svg id="hand" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0"/></svg>
+
 <p id="live" class="sr" aria-live="polite"></p>
 
 <button id="sound" type="button" aria-label="Turn music off" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="waves" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M17 9l5 6M22 9l-5 6"/></svg></button>
 <audio id="song" src="jingle_bells.mp3" loop preload="none"></audio>
 
-<section id="gift" class="tied" aria-label="A present tied with a bow">
-  <div class="half top"></div>
-  <div class="half bottom"></div>
-  <div class="band left"></div>
-  <div class="band right"></div>
-  <button id="open" type="button" disabled><span>Loading</span><svg id="bow" viewBox="-200 -120 400 280" aria-hidden="true"></svg></button>
-  <p class="note">Best with the sound on</p>
+<section id="gift" aria-label="A present tied with a bow">
+  <button id="open" type="button" disabled><span>One moment</span></button>
+  <p class="note" id="note">Tap the bow, or give it a shake</p>
 </section>
 <noscript><p class="nojs">Merry Christmas Have a lovely Christmas and a happy New Year.</p></noscript>
 </body>
