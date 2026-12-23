@@ -22,9 +22,9 @@
 <link rel="preload" href="text-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="globe.bin" as="fetch" crossorigin>
 <link rel="preload" href="interior_night.webp" as="image" crossorigin>
-<link rel="stylesheet" href="style.css?v=4a6720fa48">
+<link rel="stylesheet" href="style.css?v=219dc1cdc4">
 <script src="safety.js"></script>
-<script type="module" src="app.js?v=5b03c2ba8a"></script>
+<script type="module" src="app.js?v=41a7f1486c"></script>
 </head>
 <body>
 <canvas id="globe" role="button" tabindex="-1" aria-label="Snow globe with a snowman inside. Press Space to shake it." data-plaque="Merry Christmas" data-tag=""></canvas>
@@ -38,7 +38,7 @@
   <div id="msg" class="off" aria-hidden="true">
     <h2>Merry Christmas</h2>
     <p>Wishing you a warm Christmas and a New Year full of good things.</p>
-    <p class="more">Go on, shake it again</p>
+    <p class="more" id="more">Swipe the globe to shake it again</p>
   </div>
 </main>
 <svg id="hand" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 11.5V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4M14 10V8a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2M10 9.9V9a2 2 0 0 0-2-2 2 2 0 0 0-2 2v5M6 14a2 2 0 0 0-2-2 2 2 0 0 0-2 2M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0"/></svg>
@@ -50,7 +50,7 @@
 
 <section id="gift" aria-label="A present tied with a bow">
   <button id="open" type="button" disabled><span>One moment</span></button>
-  <p class="note" id="note">Tap the bow, or give it a shake</p>
+  <p class="note" id="note">Tap the bow, or swipe it side to side</p>
 </section>
 <noscript><p class="nojs">Merry Christmas Wishing you a warm Christmas and a New Year full of good things.</p></noscript>
 </body>
